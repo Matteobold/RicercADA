@@ -1,0 +1,32 @@
+# =========================================================================
+# RicercADA - Dipendenze di Produzione (CPU-Only & Offline-First)
+# =========================================================================
+# NOTA CRUCIALE PER IL PACKAGING E RUNTIME (PyInstaller / Windows):
+# Per evitare di scaricare e impacchettare i binari CUDA (oltre 3-4 GB di DLL GPU),
+# PyTorch DEVE essere installato strettamente con la build CPU-only:
+# Comando esplicito alternativo: pip install torch --index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+
+# Framework Web & Routing
+flask>=3.0.0
+
+# Elaborazione Dati & Backup Locale
+pandas>=2.2.0
+openpyxl>=3.1.0
+numpy>=1.26.0
+
+# Modello Semantico Locale & Embedding
+sentence-transformers>=3.0.0
+
+# Networking Resiliente in Streaming
+httpx>=0.27.0
+
+# Indice Vettoriale FAISS con Memory Mapping (mmap)
+faiss-cpu>=1.8.0
+
+# Parser Streaming JSON a Basso Consumo RAM (Prevenzione OOM)
+ijson>=3.3.0
+
+# Stemmer morfologico multilingua per normalizzazione singolare/plurale
+snowballstemmer>=2.2.0
