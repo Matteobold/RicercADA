@@ -14,7 +14,7 @@ L'applicazione integra un motore di **ricerca ibrida a doppio canale**:
 1. **Ricerca lessicale e morfologica**: interrogazione SQLite ad alte prestazioni con normalizzazione flessibile singolare/plurale (stemmer italiano `snowballstemmer`, varianti morfologiche e corrispondenze esatte con priorità massima).
 2. **Ricerca concettuale e semantica**: ricerca vettoriale basata su embedding multilingua (`sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`) ed indice **FAISS** montato in memoria tramite Memory Mapping (`IO_FLAG_MMAP`), con soglia rigorosa di sbarramento (0.55) per azzerare i falsi positivi.
 
-L'interfaccia si avvia istantaneamente servendo una schermata di attesa minimale e apre in automatico il browser predefinito mentre carica i modelli in memoria in background.
+Al primo avvio, l'interfaccia si avvia servendo una schermata di attesa minimale e apre in automatico il browser predefinito mentre carica i modelli in memoria in background.
 
 ---
 
@@ -133,7 +133,7 @@ Per generare l'installer Windows di rilascio (`output\RicercADA_Setup.exe`):
    & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" ricercada.iss
    ```
 
-*Nota*: L'eseguibile compilato e l'installer non sono tracciati nel repository git, ma vengono distribuiti tramite le **Releases** su GitHub.
+*Nota*: L'eseguibile compilato e l'installer non sono tracciati nel repository git, possono essere distribuiti tramite le **Releases** su GitHub.
 
 ---
 
