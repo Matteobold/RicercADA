@@ -59,7 +59,7 @@ L'interfaccia supporta nativamente sia la modalità scura sia la modalità chiar
 
 1. **Clonare la repository**:
    ```bash
-   git clone https://github.com/<tuo-utente>/RicercADA.git
+   git clone https://github.com/Matteobold/RicercADA.git
    cd RicercADA
    ```
 
